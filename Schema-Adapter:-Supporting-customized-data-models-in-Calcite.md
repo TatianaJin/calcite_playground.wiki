@@ -35,13 +35,13 @@ Calcite uses JSON file to specify the model, e.g. [toy model](https://github.com
 
 #### Table: Provides iterators over records (e.g. [PartsTable](https://github.com/TatianaJin/calcite_playground/blob/master/src/main/java/org/tatiana/calcite/playground/data/PartsTable.java))
 1. Implement the interface `org.apache.calcite.schema.Table`, or extends `org.apache.calcite.schema.impl.AbstractTable` for a quick start
-2. The simplest: The `ScannableTable` interface (#scannable-table)
+2. The simplest: The `ScannableTable` interface
 	1. Implement the `scan()` method to return an enumerator over the rows in the table
 	2. The `Enumerator` interface: current(), moveNext(), reset(), close()
 
 ## More on Tables and Views
 #### Table interfaces: Scannable, translatable, and filterable
-1. ScannableTable: [see above](#5-table-provides-iterators-over-records-eg-partstable)
+1. ScannableTable: [see above](#table-provides-iterators-over-records-eg-partstable)
 2. FilterableTable
 	1. Implement the `scan(DataContext root, List<RexNode> filters)` method to return an enumerator over the rows in the table
 		1. The list of filters is mutable. If the table can implement a particular filter, it should remove that filter from the list, else it should leave it in the list. Any filters remaining will be implemented by the consuming Calcite operator.
