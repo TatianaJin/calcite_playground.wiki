@@ -4,8 +4,8 @@ Hope I can have fun getting familiar with different components in Calcite and kn
 
 [1. Schema Adapter: Supporting customized data models in Calcite ](https://github.com/TatianaJin/calcite_playground/wiki/Schema-Adapter:-Supporting-customized-data-models-in-Calcite)
 
-[2. TODO The Volcano Planner: Optimizing query plans](Schema-Adapter:-Supporting-customized-data-models-in-Calcite)
+[2. TODO The Volcano Planner: Optimizing query plans]()
 
-[3. Cost Models: Customizing query optimization]()
+[3. TODO Cost Models: Customizing query optimization]()
 
 [4. TODO Materialized Views: Maintenance and query rewriting]()
